@@ -1,0 +1,1 @@
+{"description":"One bold, checkable line about Bitcoin and AI in 2027, written to /output/entry.txt.","engines":{"node":">=22"},"license":"MIT","name":"btc-ai-2027-call","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
